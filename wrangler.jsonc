@@ -2,6 +2,7 @@
   "name": "ios-forge",
   "compatibility_date": "2026-12-12",
   "assets": {
+    "directory": "./dist",
     "not_found_handling": "single-page-application"
   }
 }
