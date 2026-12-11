@@ -2,7 +2,7 @@
 
 **IOS Forge** is a responsive, dark-mode Cisco IOS configuration template generator and CLI autocomplete workspace built for network administrators and CCNA/CCNP engineers. It is configured for edge deployment on **Cloudflare Workers with Static Assets**.
 
-🔗 **Live Demo:** `[Insert Demo URL Here — e.g., https://ios-forge.your-subdomain.workers.dev]`
+🔗 **Live Demo:** [https://ios-forge.mkcs121.workers.dev]
 
 ## Features
 
